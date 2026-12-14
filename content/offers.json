@@ -1,0 +1,27 @@
+{
+  "$comment": "Offer windows are half-open: active when startDate <= now < endDate. Dates must be ISO 8601 with an explicit offset (+05:30 = IST). An endDate of 2027-01-01T00:00:00+05:30 means the offer runs through 31 Dec 23:59:59 IST. Higher priority wins when offers overlap.",
+  "offers": [
+    {
+      "id": "brew15-dec26",
+      "type": "percent_off",
+      "percent": 15,
+      "headline": "Flat 15% off with code BREW15",
+      "code": "BREW15",
+      "startDate": "2026-12-01T00:00:00+05:30",
+      "endDate": "2027-01-01T00:00:00+05:30",
+      "appliesTo": "all",
+      "priority": 10
+    },
+    {
+      "id": "b2g1-jan27",
+      "type": "bxgy",
+      "buy": 2,
+      "get": 1,
+      "headline": "Buy 2 packs, get 1 free",
+      "startDate": "2027-01-10T00:00:00+05:30",
+      "endDate": "2027-01-21T00:00:00+05:30",
+      "appliesTo": ["classic-cold-brew", "hazelnut-cold-brew"],
+      "priority": 20
+    }
+  ]
+}

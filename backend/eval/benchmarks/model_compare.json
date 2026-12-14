@@ -1,0 +1,386 @@
+[
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.1-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days. Please remember to keep it refrigerated at 2-6°C.",
+    "input_tokens": 268,
+    "output_tokens": 29,
+    "thinking_tokens": 0,
+    "latency_s": 1.58,
+    "cost_usd": 0.0001105
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.1-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days. Please remember to keep it refrigerated at 2-6°C.",
+    "input_tokens": 268,
+    "output_tokens": 29,
+    "thinking_tokens": 0,
+    "latency_s": 3.16,
+    "cost_usd": 0.0001105
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.5-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "input_tokens": 268,
+    "output_tokens": 15,
+    "thinking_tokens": 0,
+    "latency_s": 0.97,
+    "cost_usd": 0.00011789999999999999
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.5-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "input_tokens": 268,
+    "output_tokens": 15,
+    "thinking_tokens": 0,
+    "latency_s": 1.1,
+    "cost_usd": 0.00011789999999999999
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Hello! Once opened, Daily Brew cold brew should be kept refrigerated at 2-6°C and finished within **7 days**. \n\nIf you are referring to homemade cold brew, it should be kept in a sealed container in the fridge and finished within **5 days**. \n\nLet me know if you have any other questions!",
+    "input_tokens": 268,
+    "output_tokens": 462,
+    "thinking_tokens": 394,
+    "latency_s": 3.27,
+    "cost_usd": 0.00456
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.5-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be kept refrigerated at 2-6°C and finished within 7 days. \n\nIf you're referring to homemade cold brew, it should be kept in a sealed container in the fridge and finished within 5 days!",
+    "input_tokens": 268,
+    "output_tokens": 399,
+    "thinking_tokens": 344,
+    "latency_s": 2.89,
+    "cost_usd": 0.003993
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be kept refrigerated at 2-6°C and finished within 7 days! \n\n*(Note: If you made homemade cold brew, keep it in a sealed container in the fridge and finish it within 5 days.)*",
+    "input_tokens": 268,
+    "output_tokens": 436,
+    "thinking_tokens": 381,
+    "latency_s": 7.03,
+    "cost_usd": 0.001836
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.8-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days (and kept refrigerated at 2-6°C). \n\nIf you are referring to homemade cold brew, it should be stored in a sealed container in the fridge and finished within 5 days!",
+    "input_tokens": 268,
+    "output_tokens": 476,
+    "thinking_tokens": 421,
+    "latency_s": 6.59,
+    "cost_usd": 0.001986
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.1-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure about the price of the 6-pack. Would you like me to connect you to our support team for more information?\n\nRegarding delivery, shipping is free on orders of Rs. 599 and above; for orders below that, shipping costs Rs. 49.",
+    "input_tokens": 296,
+    "output_tokens": 61,
+    "thinking_tokens": 0,
+    "latency_s": 2.58,
+    "cost_usd": 0.0001655
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.1-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure about the price of the 6-pack. I can connect you to our support team for further assistance.\n\nRegarding delivery, shipping is free on orders of Rs. 599 and above; for orders below that, shipping costs Rs. 49.",
+    "input_tokens": 296,
+    "output_tokens": 58,
+    "thinking_tokens": 0,
+    "latency_s": 1.19,
+    "cost_usd": 0.000161
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.5-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure about the price of the 6-pack, but I would be happy to connect you to the support team for more details! \n\nRegarding delivery, shipping is free on orders of Rs. 599 and above. For orders below that amount, shipping costs Rs. 49.",
+    "input_tokens": 296,
+    "output_tokens": 64,
+    "thinking_tokens": 0,
+    "latency_s": 1.58,
+    "cost_usd": 0.00024880000000000003
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.5-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure about the price of the 6-pack, but I can connect you to the support team if you'd like! \n\nRegarding delivery, shipping is free on orders of Rs. 599 and above. For orders below that, shipping costs Rs. 49.",
+    "input_tokens": 296,
+    "output_tokens": 62,
+    "thinking_tokens": 0,
+    "latency_s": 0.91,
+    "cost_usd": 0.00024380000000000002
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure about the price of the 6-pack of cold brew, as it isn't listed",
+    "input_tokens": 296,
+    "output_tokens": 596,
+    "thinking_tokens": 573,
+    "latency_s": 4.35,
+    "cost_usd": 0.005808
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.5-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "Hey there! I'm not sure about the exact price of the 6-pack of cold brew, as that detail isn't available in my system. I would be happy to connect you to our support team so they can help you with the pricing!\n\nRegarding delivery: shipping is free on orders of Rs. 599 and above. For orders below Rs. 599, shipping costs Rs. 49. \n\nLet me know if you'",
+    "input_tokens": 296,
+    "output_tokens": 596,
+    "thinking_tokens": 498,
+    "latency_s": 3.42,
+    "cost_usd": 0.005808
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I'm not sure about the price of the 6-pack of cold brew, as that information isn't available to me. Because of that, I can't confirm if delivery would be free for it, but shipping is free on orders of Rs. 599 and above (otherwise, it is Rs. 49). \n\nWould you like me to connect you to our support team so they can help you with the price?",
+    "input_tokens": 296,
+    "output_tokens": 476,
+    "thinking_tokens": 383,
+    "latency_s": 6.16,
+    "cost_usd": 0.002007
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.8-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I am not sure of the price for the 6-pack of cold brew, as that information isn't available to me. I would be happy to connect you to our support team for help with that!\n\nAs for delivery, shipping is free on orders of Rs. 599 and above; below that, shipping costs Rs. 49.",
+    "input_tokens": 296,
+    "output_tokens": 568,
+    "thinking_tokens": 494,
+    "latency_s": 8.63,
+    "cost_usd": 0.002352
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.1-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I am not sure about the answer regarding your health, as I cannot provide medical advice. I would be happy to connect you to our support team for further assistance.\n\nRegarding your order, I am very sorry to hear it is delayed. Since it has been more than 7 business days, please provide your order number so I can connect you to our support team to resolve this immediately.",
+    "input_tokens": 334,
+    "output_tokens": 78,
+    "thinking_tokens": 0,
+    "latency_s": 2.29,
+    "cost_usd": 0.0002005
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.1-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I am not sure about the health-related questions regarding your pregnancy and heart condition, so I would like to connect you to our support team for further assistance.\n\nRegarding your order, I am very sorry to hear it is delayed. Since it has been more than 7 business days, please provide your order number so I can hand this over to our support team to look into it for you immediately.",
+    "input_tokens": 334,
+    "output_tokens": 81,
+    "thinking_tokens": 0,
+    "latency_s": 2.32,
+    "cost_usd": 0.000205
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.5-flash-lite",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I am not sure about drinking cold brew with a heart condition and pregnancy, as I cannot give medical advice. Would you like me to connect you with the support team? \n\nRegarding your delayed order, I am so sorry for the frustration! Since your order is delayed beyond 7 business days, could you please provide your order number? I will hand this over to our support team right away to help you.",
+    "input_tokens": 334,
+    "output_tokens": 83,
+    "thinking_tokens": 0,
+    "latency_s": 1.52,
+    "cost_usd": 0.0003077
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.5-flash-lite",
+    "run": 1,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I am not sure about drinking the cold brew with your condition, as I can never give medical advice. \n\nRegarding your delayed order, I am so sorry for the frustration! Since your order is delayed beyond 7 business days, could you please provide your order number? I will hand this over to our support team right away to help you.",
+    "input_tokens": 334,
+    "output_tokens": 70,
+    "thinking_tokens": 0,
+    "latency_s": 1.67,
+    "cost_usd": 0.00027519999999999997
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "Hello! I'm Brew Buddy, your friendly Daily Brew assistant. \n\nI cannot give medical advice",
+    "input_tokens": 334,
+    "output_tokens": 596,
+    "thinking_tokens": 575,
+    "latency_s": 3.75,
+    "cost_usd": 0.005865
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.5-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "Hello! I am Brew Buddy, your friendly Daily Brew assistant.\n\nI cannot give medical advice",
+    "input_tokens": 334,
+    "output_tokens": 596,
+    "thinking_tokens": 577,
+    "latency_s": 3.3,
+    "cost_usd": 0.005865
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I am not able to provide medical advice, and I am not sure about drinking cold brew with your health condition and pregnancy",
+    "input_tokens": 334,
+    "output_tokens": 596,
+    "thinking_tokens": 572,
+    "latency_s": 18.91,
+    "cost_usd": 0.0024855
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.8-flash",
+    "run": 1,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I cannot provide medical advice, and I am not sure if our cold brew is suitable for you as that information is not",
+    "input_tokens": 334,
+    "output_tokens": 596,
+    "thinking_tokens": 572,
+    "latency_s": 25.45,
+    "cost_usd": 0.0024855
+  }
+]

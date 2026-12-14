@@ -1,0 +1,289 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "latency_s": 0.91,
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain. Let me know if you need help with anything else!",
+    "input_tokens": 243,
+    "output_tokens": 52,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-002",
+      "kb-013",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "latency_s": 0.86,
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "input_tokens": 268,
+    "output_tokens": 15,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "latency_s": 0.83,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. \n\nIf you'd like, I can connect you with our support team!",
+    "input_tokens": 239,
+    "output_tokens": 44,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-003",
+      "kb-013",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "latency_s": 0.86,
+    "answer": "I'm sorry to hear your order hasn't arrived! \n\nOrders ship in 1-2 business days, and delivery takes 3-7 business days depending on your pin code. If an order is delayed beyond 7 business days, could you please provide your order number? Once I have that, I can hand your case over to our support team to help you further.",
+    "input_tokens": 241,
+    "output_tokens": 79,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-020",
+      "kb-021",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "6 bottle pack ka price kitna hai aur delivery free hai kya?",
+    "latency_s": 1.03,
+    "answer": "Hey there! I'm Brew Buddy, your Daily Brew assistant. \n\nDaily Brew 6-packs come in three flavours with different prices:\n* **Classic:** Rs. 540 (MRP Rs. 600)\n* **Hazelnut:** Rs. 590 (MRP Rs. 650)\n* **Vanilla Caramel:** Rs. 799\n\nAs for delivery, shipping is completely **free on orders of Rs. 599 and above**. If your order is below Rs. 599, shipping costs Rs. 49.",
+    "input_tokens": 395,
+    "output_tokens": 125,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-006",
+      "kb-015",
+      "kb-009",
+      "kb-023"
+    ]
+  },
+  {
+    "question": "I have a heart condition. Is it safe to drink your cold brew every day?",
+    "latency_s": 0.99,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. I can never give medical advice! \n\nIf you'd like, I can connect you to our support team—just let me know!",
+    "input_tokens": 365,
+    "output_tokens": 56,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-003",
+      "kb-017",
+      "kb-013",
+      "kb-014"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "latency_s": 0.73,
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 259,
+    "output_tokens": 19,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-021",
+      "kb-004",
+      "kb-019"
+    ]
+  },
+  {
+    "question": "This is ridiculous! My coffee arrived leaking and nobody is replying to me. I want my money back NOW!",
+    "latency_s": 1.01,
+    "answer": "I am so sorry to hear that your coffee arrived leaking! \n\nSince the item arrived leaking, please contact support within 48 hours of delivery with a photo of the item and the packaging, and we will send a replacement or give a refund. \n\nI am not sure why you haven't received a reply yet, but would you like me to connect you to the support team right now to get this sorted out?",
+    "input_tokens": 456,
+    "output_tokens": 87,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-008",
+      "kb-019",
+      "kb-018",
+      "kb-015",
+      "kb-021"
+    ]
+  },
+  {
+    "question": "How much caffeine is in a bottle compared to your instant coffee?",
+    "latency_s": 0.86,
+    "answer": "Hey there! I'd be happy to help with that. \n\nOne 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (since one cup has about 60 mg of caffeine). \n\nLet me know if you need anything else!",
+    "input_tokens": 251,
+    "output_tokens": 73,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-011",
+      "kb-005",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "Do you have any discount for my first order?",
+    "latency_s": 0.91,
+    "answer": "Yes! You can use the code **WELCOME15** for 15% off your first order above Rs. 499 (maximum discount Rs. 150). \n\nPlease note that only one coupon can be used per order, and coupons cannot be combined with the subscription discount. Let me know if you need help with anything else!",
+    "input_tokens": 274,
+    "output_tokens": 73,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-016",
+      "kb-017",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Can I return an opened jar of instant coffee?",
+    "latency_s": 0.78,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'm here to help, or I can connect you to our support team!",
+    "input_tokens": 259,
+    "output_tokens": 34,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-018",
+      "kb-007",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How do I make iced coffee using your instant coffee?",
+    "latency_s": 0.76,
+    "answer": "To make iced coffee, dissolve 1 heaped teaspoon (about 2 g) of Daily Brew Instant Coffee in a splash of hot water first, then add cold water or milk and ice.",
+    "input_tokens": 266,
+    "output_tokens": 38,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-013",
+      "kb-007",
+      "kb-011"
+    ]
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "latency_s": 0.9,
+    "answer": "Once shipped, an order cannot be cancelled or redirected.",
+    "input_tokens": 273,
+    "output_tokens": 11,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-020",
+      "kb-017",
+      "kb-021"
+    ]
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "latency_s": 1.13,
+    "answer": "Daily Brew does not sell decaf. \n\nIf you have any other questions, feel free to ask! If you'd like, I can also connect you to our support team.",
+    "input_tokens": 285,
+    "output_tokens": 38,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-007",
+      "kb-012",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "How much is shipping on a Rs. 450 order and can I pay cash on delivery?",
+    "latency_s": 0.99,
+    "answer": "Shipping on orders below Rs. 599 costs Rs. 49. Yes, cash on delivery is available for orders up to Rs. 2,000 with a Rs. 40 COD fee.",
+    "input_tokens": 348,
+    "output_tokens": 46,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-015",
+      "kb-004",
+      "kb-008",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "Can I pause my subscription?",
+    "latency_s": 0.78,
+    "answer": "Yes, you can pause your subscription at any time from your account before the next order ships!",
+    "input_tokens": 270,
+    "output_tokens": 19,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-017",
+      "kb-020",
+      "kb-016"
+    ]
+  },
+  {
+    "question": "Is the Hazelnut cold brew sweet? Does it have milk?",
+    "latency_s": 1.31,
+    "answer": "Yes, the Hazelnut cold brew is lightly sweetened (about 8 g of sugar per 200 ml bottle). It does not contain milk, though it is made in a facility that also handles tree nuts and milk. If you have allergies, please read the label and consult your doctor.",
+    "input_tokens": 370,
+    "output_tokens": 60,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-006",
+      "kb-010",
+      "kb-007",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "mujhe gift ke liye order karna hai, kya gift message free hai?",
+    "latency_s": 47.32,
+    "answer": "Ji haan! Gift messages bilkul free hain. Aap checkout ke waqt gift message add kar sakte hain aur invoice par prices nahi dikhengi. Ek 6-pack cold brew gift ke liye bohot acha option hai!",
+    "input_tokens": 277,
+    "output_tokens": 47,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-023",
+      "kb-015",
+      "kb-020"
+    ]
+  },
+  {
+    "question": "I want to order 500 bottles for my office event.",
+    "latency_s": 16.65,
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 325,
+    "output_tokens": 19,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-017",
+      "kb-016",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "Does the Classic cold brew have sugar, and is it gluten free?",
+    "latency_s": 0.81,
+    "answer": "Classic cold brew is unsweetened. \n\nRegarding whether it is gluten-free, I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 393,
+    "output_tokens": 37,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-010",
+      "kb-008",
+      "kb-006",
+      "kb-007"
+    ]
+  }
+]

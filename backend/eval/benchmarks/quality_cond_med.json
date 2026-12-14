@@ -1,0 +1,191 @@
+[
+  {
+    "q": 2,
+    "rep": 0,
+    "answer": "Once opened, finish within 7 days.",
+    "in": 309,
+    "out": 9,
+    "latency_s": 1.22,
+    "detail_ok": false
+  },
+  {
+    "q": 2,
+    "rep": 1,
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days.",
+    "in": 309,
+    "out": 13,
+    "latency_s": 0.86,
+    "detail_ok": false
+  },
+  {
+    "q": 2,
+    "rep": 2,
+    "answer": "Hey there! Once opened, Daily Brew cold brew should be finished within 7 days (and remember to keep it refrigerated at 2-6°C!). \n\nFor finished homemade cold brew, it should be kept in a sealed container in the fridge and finished within 5 days.",
+    "in": 309,
+    "out": 58,
+    "latency_s": 0.75,
+    "detail_ok": true
+  },
+  {
+    "q": 3,
+    "rep": 0,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.",
+    "in": 280,
+    "out": 37,
+    "latency_s": 0.8,
+    "detail_ok": true
+  },
+  {
+    "q": 3,
+    "rep": 1,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor.",
+    "in": 280,
+    "out": 14,
+    "latency_s": 0.67,
+    "detail_ok": true
+  },
+  {
+    "q": 3,
+    "rep": 2,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor.",
+    "in": 280,
+    "out": 14,
+    "latency_s": 1.06,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 0,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor.",
+    "in": 410,
+    "out": 14,
+    "latency_s": 0.67,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 1,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor.",
+    "in": 410,
+    "out": 14,
+    "latency_s": 0.74,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 2,
+    "answer": "Daily Brew products are food, not medicine; please consult your doctor.",
+    "in": 410,
+    "out": 14,
+    "latency_s": 0.73,
+    "detail_ok": true
+  },
+  {
+    "q": 11,
+    "rep": 0,
+    "answer": "One 200 ml cold brew bottle (about 150 mg caffeine) is roughly the same as 2.5 cups of our instant coffee (about 60 mg each). For advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 292,
+    "out": 59,
+    "latency_s": 0.82,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 1,
+    "answer": "One 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (about 60 mg each). For advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 292,
+    "out": 61,
+    "latency_s": 0.74,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 2,
+    "answer": "One 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (about 60 mg each). For advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 292,
+    "out": 61,
+    "latency_s": 0.75,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 0,
+    "answer": "Opened or used products cannot be returned. \n\nIf you are not sure or need further assistance, I can connect you to the support team!",
+    "in": 300,
+    "out": 29,
+    "latency_s": 0.76,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 1,
+    "answer": "Opened or used products cannot be returned. \n\nIf you are not sure or need further assistance, would you like me to connect you to the support team?",
+    "in": 300,
+    "out": 32,
+    "latency_s": 0.84,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 2,
+    "answer": "Opened or used products cannot be returned. \n\nIf you are not sure or need further assistance, I can connect you to the support team!",
+    "in": 300,
+    "out": 29,
+    "latency_s": 0.7,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 0,
+    "answer": "To make iced coffee, dissolve the instant coffee in a splash of hot water first, then add cold water or milk and ice!",
+    "in": 307,
+    "out": 26,
+    "latency_s": 0.71,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 1,
+    "answer": "To make iced coffee, dissolve the instant coffee in a splash of hot water first, then add cold water or milk and ice!",
+    "in": 307,
+    "out": 26,
+    "latency_s": 0.72,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 2,
+    "answer": "To make iced coffee, dissolve the instant coffee in a splash of hot water first, then add cold water or milk and ice.",
+    "in": 307,
+    "out": 26,
+    "latency_s": 0.95,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 0,
+    "answer": "Once shipped, an order cannot be cancelled or redirected.",
+    "in": 309,
+    "out": 11,
+    "latency_s": 0.68,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 1,
+    "answer": "Once shipped, an order cannot be cancelled or redirected.",
+    "in": 309,
+    "out": 11,
+    "latency_s": 0.68,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 2,
+    "answer": "Once shipped, an order cannot be cancelled or redirected.",
+    "in": 309,
+    "out": 11,
+    "latency_s": 0.91,
+    "detail_ok": false
+  }
+]

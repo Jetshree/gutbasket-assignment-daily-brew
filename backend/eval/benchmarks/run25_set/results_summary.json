@@ -1,0 +1,53 @@
+{
+  "usd_to_inr": 96.5,
+  "price_usd_per_1M": {
+    "gemini-3.5-flash-lite": [
+      0.3,
+      2.5
+    ]
+  },
+  "summary": [
+    {
+      "version": "baseline",
+      "avg_input": 1638.28,
+      "avg_output": 42.32,
+      "rs_per_1000": 57.637906,
+      "avg_latency": 5.2144,
+      "median_latency": 1.62,
+      "retried": 0,
+      "paths": {
+        "llm": 25,
+        "cache": 0
+      },
+      "errors": 0
+    },
+    {
+      "version": "brew_buddy",
+      "avg_input": 295.0,
+      "avg_output": 45.84,
+      "rs_per_1000": 19.599149999999998,
+      "avg_latency": 1.2912000000000001,
+      "median_latency": 1.24,
+      "retried": 0,
+      "paths": {
+        "llm": 25,
+        "cache": 0
+      },
+      "errors": 0
+    },
+    {
+      "version": "brew_buddy_nocache",
+      "avg_input": 295.0,
+      "avg_output": 47.88,
+      "rs_per_1000": 20.0913,
+      "avg_latency": 1.8364000000000003,
+      "median_latency": 0.94,
+      "retried": 0,
+      "paths": {
+        "llm": 25,
+        "cache": 0
+      },
+      "errors": 0
+    }
+  ]
+}

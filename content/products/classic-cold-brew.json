@@ -1,0 +1,138 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "shortName": "Classic Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "tagline": "Smooth, bold and never bitter. Steeped slow for 16 hours.",
+  "description": "100% Arabica coffee steeped cold for 16 hours, then filtered twice for a clean, chocolatey cup with low acidity. Unsweetened and ready to pour, straight from the fridge. Six 200 ml bottles, enough for a work week plus a lazy Sunday.",
+  "price": 540,
+  "mrp": 600,
+  "currency": "INR",
+  "illustration": {
+    "label": "CLASSIC",
+    "alt": "Illustration of a Daily Brew Classic Cold Brew bottle in front of a six-pack carton"
+  },
+  "badges": ["Bestseller", "No added sugar", "100% Arabica"],
+  "benefits": [
+    {
+      "icon": "bolt",
+      "title": "Real caffeine kick",
+      "text": "About 150 mg per bottle, roughly 2.5 cups of instant coffee."
+    },
+    {
+      "icon": "leaf",
+      "title": "Nothing but coffee",
+      "text": "Just filtered water and Arabica beans. No sugar, no milk."
+    },
+    {
+      "icon": "drop",
+      "title": "Low-acid and smooth",
+      "text": "Cold steeping keeps it mellow, so it's easy on the palate."
+    }
+  ],
+  "ingredients": {
+    "items": ["Filtered water", "100% Arabica coffee"],
+    "note": "No added sugar, no milk, no preservatives. Made in a facility that also handles tree nuts and milk."
+  },
+  "nutrition": [
+    { "label": "Calories", "value": "5 kcal" },
+    { "label": "Caffeine", "value": "~150 mg" },
+    { "label": "Sugar", "value": "0 g" },
+    { "label": "Milk", "value": "None" }
+  ],
+  "nutritionBasis": "per 200 ml bottle",
+  "howToServe": [
+    { "step": 1, "icon": "shake", "title": "Shake it", "text": "Give the bottle a good shake. Natural coffee oils settle on top." },
+    { "step": 2, "icon": "snow", "title": "Keep it cold", "text": "Store at 2–6°C. Once opened, finish within 7 days." },
+    { "step": 3, "icon": "ice", "title": "Pour over ice", "text": "Fill a tall glass with ice and pour the full bottle over it." },
+    { "step": 4, "icon": "milk", "title": "Make it yours", "text": "Top with cold milk for a latte, or tonic water for an espresso-tonic." }
+  ],
+  "faqs": [
+    {
+      "q": "How long does it last once opened?",
+      "a": "Keep it refrigerated at 2–6°C and finish an opened bottle within 7 days."
+    },
+    {
+      "q": "Is it sweetened?",
+      "a": "No. Classic is unsweetened and has no milk. Add your own milk or sweetener if you like."
+    },
+    {
+      "q": "How strong is it?",
+      "a": "Each 200 ml bottle has about 150 mg caffeine, roughly the same as 2.5 cups of our instant coffee."
+    },
+    {
+      "q": "Can I return it?",
+      "a": "Cold brew is perishable, so bottles can't be returned unless they arrive damaged, leaking, warm or wrong. Contact support within 48 hours with a photo."
+    }
+  ],
+  "reviews": {
+    "average": 4.6,
+    "count": 1284,
+    "distribution": { "5": 912, "4": 244, "3": 77, "2": 26, "1": 25 },
+    "items": [
+      {
+        "name": "Ananya R.",
+        "city": "Bengaluru",
+        "rating": 5,
+        "date": "2026-11-28",
+        "title": "Replaced my café habit",
+        "text": "I used to spend ₹250 a day on iced americanos. This tastes just as clean, no bitterness at all. Ice plus a splash of oat milk and I'm set.",
+        "verified": true
+      },
+      {
+        "name": "Rohit M.",
+        "city": "Pune",
+        "rating": 5,
+        "date": "2026-11-15",
+        "title": "Smooth, chocolatey, strong",
+        "text": "Genuinely low acid. I can drink it on an empty stomach without regretting it. One bottle gets me through my morning standups.",
+        "verified": true
+      },
+      {
+        "name": "Fatima S.",
+        "city": "Hyderabad",
+        "rating": 4,
+        "date": "2026-10-30",
+        "title": "Great with tonic",
+        "text": "Tried the espresso-tonic tip from the bottle. Brilliant on a hot afternoon. Docking a star only because I wish it came in a bigger bottle.",
+        "verified": true
+      },
+      {
+        "name": "Karan D.",
+        "city": "Delhi",
+        "rating": 5,
+        "date": "2026-10-12",
+        "title": "Arrived cold and well packed",
+        "text": "Insulated box, all six bottles intact. Tastes far better than the canned stuff I used to buy.",
+        "verified": true
+      },
+      {
+        "name": "Meera J.",
+        "city": "Ahmedabad",
+        "rating": 3,
+        "date": "2026-09-21",
+        "title": "Too strong for me black",
+        "text": "Good quality, but black is a bit intense for me. With milk it's lovely. Might try Hazelnut next.",
+        "verified": false
+      }
+    ]
+  },
+  "theme": {
+    "accent": "#C8894B",
+    "accentSoft": "#F3E3CF",
+    "accentInk": "#8A5A2B",
+    "ink": "#2B1D14"
+  },
+  "seo": {
+    "title": "Daily Brew Classic Cold Brew, 200 ml × 6 | Unsweetened, 100% Arabica",
+    "description": "Slow-steeped 100% Arabica cold brew, unsweetened and ready to drink. ~150 mg caffeine per bottle. 6 × 200 ml for ₹540."
+  },
+  "assistant": {
+    "suggestedQuestions": [
+      "How much caffeine is in one bottle?",
+      "Is the Classic sweetened?",
+      "How long does it last after opening?",
+      "Is there any offer on this pack?"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Hi there! I'm Brew Buddy! \n\nOnce opened, Daily Brew cold brew should be kept refrigerated at 2-6°C and finished within 7 days. \n\nIf you are referring to homemade cold brew, it should be kept in a sealed container in the fridge and finished within 5 days. Let me know if you need any other coffee tips!",
+    "input_tokens": 268,
+    "output_tokens": 387,
+    "thinking_tokens": 311,
+    "latency_s": 3.13,
+    "cost_usd": 0.003885
+  },
+  {
+    "qid": "simple-1",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ],
+    "text": "Once opened, Daily Brew cold brew should be finished within 7 days (and kept refrigerated at 2-6°C)! \n\nIf you are referring to homemade cold brew, it should be kept in a sealed container in the fridge and finished within 5 days.",
+    "input_tokens": 268,
+    "output_tokens": 396,
+    "thinking_tokens": 341,
+    "latency_s": 26.07,
+    "cost_usd": 0.001686
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "Hey there! I'm not sure about the price of the 6-pack of cold brew, as that information isn't listed in my system. \n\nAs for delivery, shipping is free on orders of Rs. 599 and above (and costs Rs. 49 for orders below Rs. 599). \n\nWould you like me to connect you to our support team so they can help you with the pricing for the 6-pack?",
+    "input_tokens": 296,
+    "output_tokens": 929,
+    "thinking_tokens": 831,
+    "latency_s": 5.33,
+    "cost_usd": 0.008805
+  },
+  {
+    "qid": "simple-2",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-015",
+      "kb-008",
+      "kb-023"
+    ],
+    "text": "I'm not sure of the price of the 6-pack of cold brew, as that information isn't in my notes. Would you like me to connect you with our support team to check on that for you?\n\nAs for delivery, shipping is free on orders of Rs. 599 and above (below that, shipping costs Rs. 49).",
+    "input_tokens": 296,
+    "output_tokens": 473,
+    "thinking_tokens": 396,
+    "latency_s": 26.63,
+    "cost_usd": 0.00199575
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.5-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "Hello! \n\nI cannot provide any medical advice regarding drinking cold brew during pregnancy or with a heart condition, so I strongly recommend consulting with a doctor or healthcare professional.\n\nRegarding your delayed order, I am so sorry for the frustration this has caused! Since your order has been delayed beyond 7 business days, could you please provide me with your order number? Once you share that, I will hand this over to our support team right away to get this sorted out for you.",
+    "input_tokens": 334,
+    "output_tokens": 808,
+    "thinking_tokens": 711,
+    "latency_s": 4.74,
+    "cost_usd": 0.007773
+  },
+  {
+    "qid": "complex",
+    "model": "gemini-3.8-flash",
+    "run": 0,
+    "retrieved": [
+      "kb-017",
+      "kb-014",
+      "kb-021"
+    ],
+    "text": "I cannot give medical advice, and I am not sure about health-related questions regarding pregnancy or heart conditions. Please consult your doctor or healthcare provider to see if cold brew is safe for you.\n\nRegarding your order, I am so sorry for the delay and frustration! Since your order has been delayed beyond 7 business days, could you please share your order number? I will hand this over to our support team right away to get this resolved for you.",
+    "input_tokens": 334,
+    "output_tokens": 686,
+    "thinking_tokens": 594,
+    "latency_s": 32.44,
+    "cost_usd": 0.002823
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "shortName": "Hazelnut Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "tagline": "Toasty hazelnut over slow-steeped Arabica, just lightly sweet.",
+  "description": "Our 16-hour Arabica cold brew with natural hazelnut flavour and a light touch of cane sugar (about 8 g a bottle). Nutty, rounded and dessert-like without being heavy. No milk, so you can pour it black over ice or turn it into the easiest latte you'll make all week.",
+  "price": 590,
+  "mrp": 650,
+  "currency": "INR",
+  "illustration": {
+    "label": "HAZELNUT",
+    "alt": "Illustration of a Daily Brew Hazelnut Cold Brew bottle in front of a six-pack carton"
+  },
+  "badges": ["New flavour", "Lightly sweetened", "No milk"],
+  "benefits": [
+    {
+      "icon": "nut",
+      "title": "Toasted hazelnut notes",
+      "text": "Natural hazelnut flavour that tastes roasted, not syrupy."
+    },
+    {
+      "icon": "spoon",
+      "title": "Just lightly sweet",
+      "text": "About 8 g cane sugar per bottle, far less than a café syrup shot."
+    },
+    {
+      "icon": "bolt",
+      "title": "Same proper kick",
+      "text": "About 150 mg caffeine per 200 ml bottle, like our Classic."
+    }
+  ],
+  "ingredients": {
+    "items": ["Filtered water", "100% Arabica coffee", "Cane sugar", "Natural hazelnut flavour"],
+    "note": "No milk and no preservatives. Lightly sweetened. Made in a facility that also handles tree nuts and milk, so check the label if you have allergies."
+  },
+  "nutrition": [
+    { "label": "Calories", "value": "40 kcal" },
+    { "label": "Caffeine", "value": "~150 mg" },
+    { "label": "Sugar", "value": "~8 g" },
+    { "label": "Milk", "value": "None" }
+  ],
+  "nutritionBasis": "per 200 ml bottle",
+  "howToServe": [
+    { "step": 1, "icon": "shake", "title": "Shake well", "text": "The hazelnut notes settle, so give it a few firm shakes." },
+    { "step": 2, "icon": "snow", "title": "Serve chilled", "text": "Store at 2–6°C. Once opened, finish within 7 days." },
+    { "step": 3, "icon": "ice", "title": "Over ice", "text": "Pour into a glass packed with ice for a nutty iced coffee." },
+    { "step": 4, "icon": "milk", "title": "Hazelnut latte", "text": "Add an equal splash of cold milk for a creamy, café-style latte." }
+  ],
+  "faqs": [
+    {
+      "q": "How sweet is the Hazelnut?",
+      "a": "It's lightly sweetened, with about 8 g of sugar per 200 ml bottle. If you prefer no sugar, try our Classic."
+    },
+    {
+      "q": "Does it contain nuts or milk?",
+      "a": "There's no milk in it, and the hazelnut taste comes from natural flavour. It's made in a facility that also handles tree nuts and milk, so please read the label and check with your doctor if you have allergies."
+    },
+    {
+      "q": "How long does it last once opened?",
+      "a": "Keep it refrigerated at 2–6°C and finish an opened bottle within 7 days."
+    },
+    {
+      "q": "How fast will it reach me?",
+      "a": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviews": {
+    "average": 4.5,
+    "count": 736,
+    "distribution": { "5": 490, "4": 160, "3": 50, "2": 20, "1": 16 },
+    "items": [
+      {
+        "name": "Priya K.",
+        "city": "Mumbai",
+        "rating": 5,
+        "date": "2026-12-02",
+        "title": "Tastes like a café treat",
+        "text": "Nutty without that fake syrup aftertaste. With cold milk it's better than the hazelnut latte I used to buy, and a fraction of the price.",
+        "verified": true
+      },
+      {
+        "name": "Arjun V.",
+        "city": "Chennai",
+        "rating": 5,
+        "date": "2026-11-19",
+        "title": "Perfect sweetness",
+        "text": "I don't like sugary drinks and was worried, but it's only lightly sweet. The coffee still comes through clearly.",
+        "verified": true
+      },
+      {
+        "name": "Sneha P.",
+        "city": "Kolkata",
+        "rating": 4,
+        "date": "2026-11-03",
+        "title": "My 4 pm pick-me-up",
+        "text": "Lovely over ice. I'd love a bigger pack size, as six bottles disappear fast in our house.",
+        "verified": true
+      },
+      {
+        "name": "Vikram T.",
+        "city": "Jaipur",
+        "rating": 4,
+        "date": "2026-10-17",
+        "title": "Good, but I prefer it with milk",
+        "text": "Black it's a little thin for me. With milk it's excellent and properly nutty. Delivery was quick too.",
+        "verified": true
+      },
+      {
+        "name": "Ishita G.",
+        "city": "Gurugram",
+        "rating": 5,
+        "date": "2026-09-29",
+        "title": "Gifted a pack, now they're hooked",
+        "text": "Sent a 6-pack with a gift note to my sister. She's now on her third order.",
+        "verified": false
+      }
+    ]
+  },
+  "theme": {
+    "accent": "#A0703F",
+    "accentSoft": "#EBDCC8",
+    "accentInk": "#7A5128",
+    "ink": "#2B1D14"
+  },
+  "seo": {
+    "title": "Daily Brew Hazelnut Cold Brew, 200 ml × 6 | Lightly Sweet, No Milk",
+    "description": "Slow-steeped Arabica cold brew with natural hazelnut flavour, lightly sweetened (~8 g sugar), no milk. 6 × 200 ml for ₹590."
+  },
+  "assistant": {
+    "suggestedQuestions": [
+      "How sweet is the Hazelnut?",
+      "Is it safe if I have a nut allergy?",
+      "How do I make a hazelnut latte?",
+      "Is there any offer on this pack?"
+    ]
+  }
+}

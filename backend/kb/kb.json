@@ -1,0 +1,278 @@
+[
+  {
+    "id": "kb-001",
+    "topic": "storage",
+    "text": "Keep Daily Brew cold brew refrigerated at 2-6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.",
+    "tags": [
+      "cold brew",
+      "storage",
+      "kitne din",
+      "shelf life"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-002",
+    "topic": "brewing",
+    "text": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+    "tags": [
+      "cold brew",
+      "homemade",
+      "recipe",
+      "kaise banaye"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-003",
+    "topic": "health-safety",
+    "text": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.",
+    "tags": [
+      "pregnancy",
+      "doctor",
+      "medical",
+      "heart"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-004",
+    "topic": "orders",
+    "text": "Orders ship in 1-2 business days. Delivery takes 3-7 business days depending on pin code. For order status, ask for the order number and hand over to the support team.",
+    "tags": [
+      "order status",
+      "delivery",
+      "shipping",
+      "kab aayega"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-005",
+    "topic": "caffeine",
+    "text": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.",
+    "tags": [
+      "caffeine",
+      "mg",
+      "cold brew",
+      "instant"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-006",
+    "topic": "products",
+    "text": "Daily Brew ready-to-drink cold brew comes in 200 ml bottles in three flavours: Classic, Hazelnut and Vanilla Caramel. A single bottle is Rs. 149. Packs of 6: Classic Rs. 540 (MRP Rs. 600), Hazelnut Rs. 590 (MRP Rs. 650), Vanilla Caramel Rs. 799.",
+    "tags": [
+      "cold brew",
+      "price",
+      "flavour",
+      "kitne ka"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-007",
+    "topic": "products",
+    "text": "Daily Brew Instant Coffee is a 50 g jar priced at Rs. 249, enough for about 25 cups. It is made from 100% Arabica beans.",
+    "tags": [
+      "instant coffee",
+      "price",
+      "jar",
+      "arabica"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-008",
+    "topic": "products",
+    "text": "Daily Brew Whole Beans come in a 250 g bag priced at Rs. 449. It is a medium roast of 100% Arabica. Customers can choose whole beans or a coarse grind (best for cold brew and French press) at the same price.",
+    "tags": [
+      "beans",
+      "price",
+      "grind",
+      "arabica"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-009",
+    "topic": "products",
+    "text": "Daily Brew Cold Brew Bags are a pack of 10 steeping bags for Rs. 349. Each bag makes one 300 ml glass: drop one bag in cold water, refrigerate for 12-16 hours, then remove the bag.",
+    "tags": [
+      "cold brew bags",
+      "price",
+      "steeping",
+      "bag"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-010",
+    "topic": "products",
+    "text": "Classic cold brew is unsweetened. Hazelnut and Vanilla Caramel are lightly sweetened (about 8 g sugar per 200 ml bottle). No Daily Brew cold brew contains milk. Products are made in a facility that also handles tree nuts and milk, so customers with allergies should read the label and consult their doctor. Daily Brew does not sell decaf.",
+    "tags": [
+      "allergy",
+      "sugar",
+      "milk",
+      "decaf"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-011",
+    "topic": "caffeine",
+    "text": "One 200 ml cold brew bottle (about 150 mg caffeine) is roughly the same as 2.5 cups of our instant coffee (about 60 mg each). For advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "tags": [
+      "caffeine",
+      "instant",
+      "cold brew",
+      "doctor"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-012",
+    "topic": "brewing",
+    "text": "For hot French press coffee: use 1 part coarse-ground coffee to 15 parts water at 92-96°C, steep for 4 minutes, then press and serve. For pour-over, use a medium grind with the same 1:15 ratio.",
+    "tags": [
+      "french press",
+      "pour-over",
+      "hot coffee",
+      "ratio"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-013",
+    "topic": "brewing",
+    "text": "To make Daily Brew Instant Coffee: stir 1 heaped teaspoon (about 2 g) into 150 ml of hot water. For iced coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice.",
+    "tags": [
+      "instant coffee",
+      "iced coffee",
+      "recipe",
+      "hot water"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-014",
+    "topic": "brewing",
+    "text": "Cold brew troubleshooting: if it tastes bitter, the grind is too fine or it steeped longer than 16 hours. If it tastes weak, use more coffee or steep the full 12 hours. Finished homemade cold brew should be kept in a sealed container in the fridge and finished within 5 days. It can be diluted with water or milk and served over ice.",
+    "tags": [
+      "bitter",
+      "weak",
+      "troubleshooting",
+      "homemade"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-015",
+    "topic": "orders",
+    "text": "Shipping is free on orders of Rs. 599 and above; below that, shipping costs Rs. 49. Payment options: UPI, credit/debit cards, net banking and wallets. Cash on delivery is available for orders up to Rs. 2,000 with a Rs. 40 COD fee.",
+    "tags": [
+      "shipping fee",
+      "free shipping",
+      "payment",
+      "cod"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-016",
+    "topic": "offers",
+    "text": "Use code WELCOME15 for 15% off your first order above Rs. 499 (maximum discount Rs. 150). Only one coupon can be used per order, and coupons cannot be combined with the subscription discount.",
+    "tags": [
+      "coupon",
+      "discount",
+      "welcome15",
+      "first order"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-017",
+    "topic": "offers",
+    "text": "Subscribe & Save: subscribe to any 6-pack of cold brew for 10% off its price (for example Classic Rs. 486 instead of Rs. 540) with delivery every 2 or 4 weeks. Customers can skip, pause or cancel any time from their account before the next order ships.",
+    "tags": [
+      "subscription",
+      "discount",
+      "pause",
+      "cancel"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-018",
+    "topic": "returns",
+    "text": "Opened or used products cannot be returned. Unopened Instant Coffee jars, Whole Beans bags and Cold Brew Bags can be returned within 7 days of delivery. Cold brew bottles are perishable and are not returnable unless damaged or wrong. Approved refunds go to the original payment method in 5-7 business days.",
+    "tags": [
+      "return",
+      "refund",
+      "opened",
+      "policy"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-019",
+    "topic": "returns",
+    "text": "If an item arrives damaged, leaking, wrong or warm, contact support within 48 hours of delivery with a photo of the item and the packaging. We will send a replacement or give a refund. Cold brew is shipped in insulated packaging with ice packs and should go into the fridge right away.",
+    "tags": [
+      "damaged",
+      "leaking",
+      "warm",
+      "replacement"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-020",
+    "topic": "orders",
+    "text": "An order can be cancelled for free before it ships by contacting support with the order number. The delivery address can also be changed only before shipping. Once shipped, an order cannot be cancelled or redirected.",
+    "tags": [
+      "cancel order",
+      "change address",
+      "before shipping",
+      "order"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-021",
+    "topic": "orders",
+    "text": "A tracking link is sent by SMS and email when the order ships. If an order is delayed beyond 7 business days, ask for the order number and hand over to the support team. Enter your pin code at checkout to confirm delivery is available.",
+    "tags": [
+      "tracking",
+      "delayed",
+      "late",
+      "order nahi aaya"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-022",
+    "topic": "support",
+    "text": "The Daily Brew support team is available Monday to Saturday, 9 am to 9 pm IST, at support@dailybrew.example. For order status, refunds, damaged items or anything the assistant is unsure about, hand the customer over to the support team.",
+    "tags": [
+      "support",
+      "contact",
+      "hours",
+      "email"
+    ],
+    "country": "ALL"
+  },
+  {
+    "id": "kb-023",
+    "topic": "offers",
+    "text": "Gift messages are free: add one at checkout and the invoice will not show prices. A 6-pack of cold brew makes an easy gift. Daily Brew does not currently offer bulk or corporate orders through the assistant; refer these to support.",
+    "tags": [
+      "gift",
+      "gift message",
+      "bulk",
+      "corporate"
+    ],
+    "country": "ALL"
+  }
+]

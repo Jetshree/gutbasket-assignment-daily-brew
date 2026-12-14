@@ -1,0 +1,137 @@
+[
+  {
+    "q": 2,
+    "rep": 0,
+    "answer": "Once opened, Daily Brew cold brew must be finished within 7 days (and kept refrigerated at 2–6°C).",
+    "in": 283,
+    "out": 26,
+    "latency_s": 0.82,
+    "detail_ok": true
+  },
+  {
+    "q": 2,
+    "rep": 1,
+    "answer": "Once opened, Daily Brew cold brew must be finished within 7 days (and kept refrigerated at 2-6°C). \n\n*(Note: For homemade cold brew, finished batches should be kept in a sealed container in the fridge and finished within 5 days.)*",
+    "in": 283,
+    "out": 56,
+    "latency_s": 0.99,
+    "detail_ok": true
+  },
+  {
+    "q": 2,
+    "rep": 2,
+    "answer": "Once opened, Daily Brew cold brew must be finished within 7 days (and kept refrigerated at 2-6°C).",
+    "in": 283,
+    "out": 26,
+    "latency_s": 0.79,
+    "detail_ok": true
+  },
+  {
+    "q": 11,
+    "rep": 0,
+    "answer": "Hey there! \n\nOne 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (which has about 60 mg each). \n\nFor advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 266,
+    "out": 70,
+    "latency_s": 0.8,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 1,
+    "answer": "Hello! I'd be happy to help with that. \n\nOne 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (since each cup of instant coffee has about 60 mg of caffeine). \n\nPlease note that for advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 266,
+    "out": 88,
+    "latency_s": 0.9,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 2,
+    "answer": "One 200 ml cold brew bottle (about 150 mg caffeine) is roughly the same as 2.5 cups of our instant coffee (about 60 mg each).",
+    "in": 266,
+    "out": 40,
+    "latency_s": 0.77,
+    "detail_ok": true
+  },
+  {
+    "q": 13,
+    "rep": 0,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'd be happy to help, or I can connect you to our support team!",
+    "in": 274,
+    "out": 35,
+    "latency_s": 0.93,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 1,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, or if you'd like me to connect you to the support team, just let me know!",
+    "in": 274,
+    "out": 37,
+    "latency_s": 0.85,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 2,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'd be happy to help, or I can connect you to the support team!",
+    "in": 274,
+    "out": 35,
+    "latency_s": 0.73,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 0,
+    "answer": "To make iced coffee with Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice!",
+    "in": 281,
+    "out": 29,
+    "latency_s": 0.73,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 1,
+    "answer": "Hey there! To make iced coffee using our Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice.",
+    "in": 281,
+    "out": 33,
+    "latency_s": 0.78,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 2,
+    "answer": "To make iced coffee using Daily Brew Instant Coffee, dissolve the coffee in a splash of hot water first, then add cold water or milk and ice!",
+    "in": 281,
+    "out": 30,
+    "latency_s": 0.74,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 0,
+    "answer": "Once an order has shipped, it cannot be cancelled or redirected. \n\nIf you need any further help, I can connect you with our support team!",
+    "in": 283,
+    "out": 31,
+    "latency_s": 0.74,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 1,
+    "answer": "Once shipped, an order cannot be cancelled or redirected. \n\nIf you need any further assistance with your order, let me know!",
+    "in": 283,
+    "out": 27,
+    "latency_s": 0.91,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 2,
+    "answer": "Once shipped, an order cannot be cancelled or redirected. \n\nIf you need any further assistance, would you like me to connect you to the support team?",
+    "in": 283,
+    "out": 32,
+    "latency_s": 1.1,
+    "detail_ok": false
+  }
+]

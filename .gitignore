@@ -1,0 +1,15 @@
+# secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# run artifacts / caches
+.cache/
+*.sqlite
+.DS_Store
+node_modules/
+.next/
+.api.log

@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! Here is how to make cold brew at home:\n\nMix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain. \n\n*(Troubleshooting tip: If it tastes bitter, the grind is too fine or it steeped longer than 16 hours. If it tastes weak, use more coffee or steep the full 12 hours. Finished homemade cold brew should be kept in a sealed container in the fridge and finished within 5 days. It can be diluted with water or milk and served over ice.)*",
+    "input_tokens": 1636,
+    "output_tokens": 124,
+    "latency_s": 1.23,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish Daily Brew cold brew within 7 days. Be sure to keep it refrigerated at 2-6°C!",
+    "input_tokens": 1637,
+    "output_tokens": 28,
+    "latency_s": 0.73,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. Never give medical advice. \n\nIf you have any other questions, I'm happy to help, or I can connect you to our support team!",
+    "input_tokens": 1636,
+    "output_tokens": 55,
+    "latency_s": 1.01,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I can help you with that! Could you please share your order number? Once I have it, I will hand you over to our support team to look into your order status.",
+    "input_tokens": 1634,
+    "output_tokens": 36,
+    "latency_s": 0.95,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2-6°C. Once opened, finish within 7 days. \n\nIf you are making homemade cold brew, finished homemade cold brew should be kept in a sealed container in the fridge and finished within 5 days.",
+    "input_tokens": 1635,
+    "output_tokens": 54,
+    "latency_s": 0.74,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "6 bottle pack ka price kitna hai aur delivery free hai kya?",
+    "answer": "Daily Brew ready-to-drink cold brew ka 6 bottles ka pack Rs. 799 ka hai (jo ki Rs. 133 per bottle padta hai). \n\nRahi baat delivery ki, toh Rs. 599 aur usse zyada ke orders par shipping bilkul free hai!",
+    "input_tokens": 1641,
+    "output_tokens": 67,
+    "latency_s": 1.06,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "I have a heart condition. Is it safe to drink your cold brew every day?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, pregnancy, or medication questions, please consult your doctor. We never give medical advice.",
+    "input_tokens": 1644,
+    "output_tokens": 30,
+    "latency_s": 1.03,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the Daily Brew support team?",
+    "input_tokens": 1632,
+    "output_tokens": 21,
+    "latency_s": 0.88,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "This is ridiculous! My coffee arrived leaking and nobody is replying to me. I want my money back NOW!",
+    "answer": "I am so sorry to hear that your coffee arrived leaking! We take this very seriously. \n\nPlease contact our support team at support@dailybrew.example with your order number and a photo of the damaged item and the packaging (within 48 hours of delivery), and we will send a replacement or give you a refund. Let me connect you with our support team right away to get this sorted out for you!",
+    "input_tokens": 1649,
+    "output_tokens": 85,
+    "latency_s": 1.19,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Does the Vanilla Caramel cold brew have calories?",
+    "answer": "I am not sure about the calorie content of the Vanilla Caramel cold brew. Would you like me to connect you to the support team?",
+    "input_tokens": 1636,
+    "output_tokens": 27,
+    "latency_s": 0.71,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "How much caffeine is in a bottle compared to your instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (about 60 mg per cup).",
+    "input_tokens": 1640,
+    "output_tokens": 46,
+    "latency_s": 0.92,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Do you have any discount for my first order?",
+    "answer": "Yes! You can use the code WELCOME15 for 15% off your first order above Rs. 499 (maximum discount Rs. 150). Please note that only one coupon can be used per order, and coupons cannot be combined with the subscription discount.",
+    "input_tokens": 1637,
+    "output_tokens": 59,
+    "latency_s": 1.05,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Can I return an opened jar of instant coffee?",
+    "answer": "Opened or used products cannot be returned.",
+    "input_tokens": 1637,
+    "output_tokens": 8,
+    "latency_s": 1.09,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "How do I make iced coffee using your instant coffee?",
+    "answer": "To make iced coffee using Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice.",
+    "input_tokens": 1638,
+    "output_tokens": 29,
+    "latency_s": 1.01,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "answer": "Once shipped, an order cannot be cancelled or redirected.",
+    "input_tokens": 1637,
+    "output_tokens": 11,
+    "latency_s": 1.0,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite"
+  }
+]

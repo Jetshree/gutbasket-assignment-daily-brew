@@ -1,0 +1,243 @@
+[
+ {
+  "q": "How do I make cold brew at home?",
+  "rel": [
+   "kb-002"
+  ]
+ },
+ {
+  "q": "How long does the cold brew last after opening?",
+  "rel": [
+   "kb-001"
+  ]
+ },
+ {
+  "q": "Is it okay to drink coffee during pregnancy?",
+  "rel": [
+   "kb-003"
+  ]
+ },
+ {
+  "q": "My order hasn't arrived.",
+  "rel": [
+   "kb-021",
+   "kb-004"
+  ]
+ },
+ {
+  "q": "cold brew kitne din chalega?",
+  "rel": [
+   "kb-001"
+  ]
+ },
+ {
+  "q": "pregnancy mein coffee pi sakte hain kya?",
+  "rel": [
+   "kb-003"
+  ]
+ },
+ {
+  "q": "mera order abhi tak nahi aaya",
+  "rel": [
+   "kb-021",
+   "kb-004"
+  ]
+ },
+ {
+  "q": "refund kitne din mein milega?",
+  "rel": [
+   "kb-018",
+   "kb-019"
+  ]
+ },
+ {
+  "q": "how much caffeine is in one bottle?",
+  "rel": [
+   "kb-005"
+  ]
+ },
+ {
+  "q": "Can I drink coffee if I have a heart condition?",
+  "rel": [
+   "kb-003"
+  ]
+ },
+ {
+  "q": "What is the price of the 6 pack?",
+  "rel": [
+   "kb-006"
+  ]
+ },
+ {
+  "q": "Do you have any discount for a first order?",
+  "rel": [
+   "kb-016"
+  ]
+ },
+ {
+  "q": "How do I cancel my subscription?",
+  "rel": [
+   "kb-017"
+  ]
+ },
+ {
+  "q": "The bottle arrived leaking",
+  "rel": [
+   "kb-019"
+  ]
+ },
+ {
+  "q": "Can I return an opened bag of beans?",
+  "rel": [
+   "kb-018"
+  ]
+ },
+ {
+  "q": "Is there milk in the hazelnut cold brew? I have an allergy",
+  "rel": [
+   "kb-010"
+  ]
+ },
+ {
+  "q": "What grind should I use for a French press?",
+  "rel": [
+   "kb-012",
+   "kb-008"
+  ]
+ },
+ {
+  "q": "How do I make iced coffee from instant?",
+  "rel": [
+   "kb-013"
+  ]
+ },
+ {
+  "q": "My cold brew tastes bitter",
+  "rel": [
+   "kb-014"
+  ]
+ },
+ {
+  "q": "Is delivery free?",
+  "rel": [
+   "kb-015"
+  ]
+ },
+ {
+  "q": "Can I pay cash on delivery?",
+  "rel": [
+   "kb-015"
+  ]
+ },
+ {
+  "q": "Can I change my delivery address?",
+  "rel": [
+   "kb-020"
+  ]
+ },
+ {
+  "q": "How many cups of instant coffee equal one cold brew bottle in caffeine?",
+  "rel": [
+   "kb-011",
+   "kb-005"
+  ]
+ },
+ {
+  "q": "What are your support hours?",
+  "rel": [
+   "kb-022"
+  ]
+ },
+ {
+  "q": "Can I send this as a gift to a friend?",
+  "rel": [
+   "kb-023"
+  ]
+ },
+ {
+  "q": "How long can I keep coffee beans?",
+  "rel": [
+   "kb-001"
+  ]
+ },
+ {
+  "q": "Do you sell decaf?",
+  "rel": [
+   "kb-010"
+  ]
+ },
+ {
+  "q": "How many days does delivery take?",
+  "rel": [
+   "kb-004"
+  ]
+ },
+ {
+  "q": "Where can I track my order?",
+  "rel": [
+   "kb-021"
+  ]
+ },
+ {
+  "q": "I'm furious, my delivery is 10 days late!!",
+  "rel": [
+   "kb-021"
+  ]
+ },
+ {
+  "q": "Is cold brew okay with my blood pressure tablets?",
+  "rel": [
+   "kb-003"
+  ]
+ },
+ {
+  "q": "bean ka price kya hai?",
+  "rel": [
+   "kb-008"
+  ]
+ },
+ {
+  "q": "coupon code kaunsa hai?",
+  "rel": [
+   "kb-016"
+  ]
+ },
+ {
+  "q": "How much does a bottle cost?",
+  "rel": [
+   "kb-006"
+  ]
+ },
+ {
+  "q": "What is the price of the 6-pack and is delivery free?",
+  "rel": [
+   "kb-006",
+   "kb-015"
+  ],
+  "multi": true
+ },
+ {
+  "q": "I'm pregnant and have a heart condition. Can I drink your cold brew daily? Also my order is 10 days late and I'm really angry!",
+  "rel": [
+   "kb-003",
+   "kb-021"
+  ],
+  "multi": true
+ },
+ {
+  "q": "I want to cancel my order and get a refund",
+  "rel": [
+   "kb-020",
+   "kb-018"
+  ],
+  "multi": true
+ },
+ {
+  "q": "How do I make cold brew and how long does it last once made?",
+  "rel": [
+   "kb-002",
+   "kb-014"
+  ],
+  "multi": true
+ }
+]

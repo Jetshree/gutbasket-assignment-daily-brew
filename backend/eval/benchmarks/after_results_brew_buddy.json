@@ -1,0 +1,216 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "latency_s": 0.95,
+    "answer": "To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+    "input_tokens": 258,
+    "output_tokens": 38,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-002",
+      "kb-013",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "latency_s": 0.95,
+    "answer": "Once opened, Daily Brew cold brew must be finished within 7 days (and kept refrigerated at 2-6°C). \n\nIf you are talking about homemade cold brew, it should be kept in a sealed container in the fridge and finished within 5 days. \n\nLet me know if you have any other questions! If you need further assistance, I can connect you with our support team.",
+    "input_tokens": 283,
+    "output_tokens": 82,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-002"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "latency_s": 0.92,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor, as I cannot give medical advice. \n\nIf you'd like, I can connect you to our support team!",
+    "input_tokens": 254,
+    "output_tokens": 51,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-003",
+      "kb-013",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "latency_s": 0.93,
+    "answer": "I'm sorry to hear your order hasn't arrived! \n\nOrders ship in 1-2 business days, and delivery takes 3-7 business days depending on your pin code. A tracking link is also sent by SMS and email when the order ships. \n\nIf your order is delayed beyond 7 business days, could you please provide your order number so I can hand this over to our support team for you?",
+    "input_tokens": 256,
+    "output_tokens": 88,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-020",
+      "kb-021",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "latency_s": 1.05,
+    "answer": "Hello! Daily Brew cold brew ko 2-6°C ke beech refrigerator mein rakhna chahiye. Ek baar khulne ke baad, ise 7 din ke andar khatam karna zaroori hai. \n\nAgar aap homemade cold brew ki baat kar rahe hain, toh use fridge mein sealed container mein rakhna chahiye aur 5 din ke andar khatam karna zaroori hai.\n\nKya aapko iske alawa kisi aur cheez mein madad chahiye? Agar aapko koi aur sawal hai, toh main aapko support team se connect kar sakta hu!",
+    "input_tokens": 307,
+    "output_tokens": 117,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-001",
+      "kb-014",
+      "kb-006"
+    ]
+  },
+  {
+    "question": "6 bottle pack ka price kitna hai aur delivery free hai kya?",
+    "latency_s": 0.88,
+    "answer": "Hey there! A 6-pack of Daily Brew ready-to-drink cold brew costs Rs. 799 (which works out to Rs. 133 per bottle). \n\nAs for delivery, shipping is free on orders of Rs. 599 and above, so your 6-pack qualifies for free delivery!",
+    "input_tokens": 386,
+    "output_tokens": 71,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-006",
+      "kb-015",
+      "kb-009",
+      "kb-023"
+    ]
+  },
+  {
+    "question": "I have a heart condition. Is it safe to drink your cold brew every day?",
+    "latency_s": 0.85,
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. We never give medical advice. \n\nIf you'd like, I can connect you to our support team!",
+    "input_tokens": 384,
+    "output_tokens": 41,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-003",
+      "kb-014",
+      "kb-019",
+      "kb-017"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "latency_s": 0.71,
+    "answer": "I'm not sure about that! Would you like me to connect you to the support team?",
+    "input_tokens": 274,
+    "output_tokens": 20,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-021",
+      "kb-004",
+      "kb-019"
+    ]
+  },
+  {
+    "question": "This is ridiculous! My coffee arrived leaking and nobody is replying to me. I want my money back NOW!",
+    "latency_s": 1.06,
+    "answer": "I am so sorry to hear that your coffee arrived leaking! \n\nIf an item arrives damaged, leaking, wrong, or warm, please contact support within **48 hours of delivery** with a photo of the item and the packaging, and we will send a replacement or give a refund. \n\nSince you are having trouble getting a response, I can connect you directly to our support team so they can help process your refund right away. Would you like me to hand this over to them?",
+    "input_tokens": 471,
+    "output_tokens": 100,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-008",
+      "kb-019",
+      "kb-018",
+      "kb-015",
+      "kb-021"
+    ]
+  },
+  {
+    "question": "Does the Vanilla Caramel cold brew have calories?",
+    "latency_s": 0.87,
+    "answer": "I am not sure about the calorie count for the Vanilla Caramel cold brew. Would you like me to connect you to the support team?",
+    "input_tokens": 321,
+    "output_tokens": 27,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-010",
+      "kb-006",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "How much caffeine is in a bottle compared to your instant coffee?",
+    "latency_s": 0.74,
+    "answer": "One 200 ml cold brew bottle (about 150 mg caffeine) is roughly the same as 2.5 cups of our instant coffee (about 60 mg each). For advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "input_tokens": 266,
+    "output_tokens": 59,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-011",
+      "kb-005",
+      "kb-007"
+    ]
+  },
+  {
+    "question": "Do you have any discount for my first order?",
+    "latency_s": 0.92,
+    "answer": "Yes! You can use the code **WELCOME15** for 15% off your first order above Rs. 499 (with a maximum discount of Rs. 150). \n\nPlease note that only one coupon can be used per order, and coupons cannot be combined with the subscription discount.",
+    "input_tokens": 284,
+    "output_tokens": 65,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-016",
+      "kb-017",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "Can I return an opened jar of instant coffee?",
+    "latency_s": 0.97,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions or need further assistance, I can connect you to the support team!",
+    "input_tokens": 274,
+    "output_tokens": 30,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-018",
+      "kb-007",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "How do I make iced coffee using your instant coffee?",
+    "latency_s": 0.8,
+    "answer": "Hey there! To make iced coffee using Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice. Enjoy your brew!",
+    "input_tokens": 281,
+    "output_tokens": 36,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-013",
+      "kb-007",
+      "kb-011"
+    ]
+  },
+  {
+    "question": "Can I cancel my order after it has shipped?",
+    "latency_s": 1.04,
+    "answer": "Once an order has shipped, it cannot be cancelled or redirected. \n\nIf you need any further help, I can connect you to the support team!",
+    "input_tokens": 283,
+    "output_tokens": 31,
+    "path": "llm",
+    "model": "gemini-3.5-flash-lite",
+    "retrieved": [
+      "kb-020",
+      "kb-017",
+      "kb-021"
+    ]
+  }
+]

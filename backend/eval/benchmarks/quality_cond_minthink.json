@@ -1,0 +1,191 @@
+[
+  {
+    "q": 2,
+    "rep": 0,
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "in": 283,
+    "out": 15,
+    "latency_s": 0.87,
+    "detail_ok": false
+  },
+  {
+    "q": 2,
+    "rep": 1,
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "in": 283,
+    "out": 15,
+    "latency_s": 0.72,
+    "detail_ok": false
+  },
+  {
+    "q": 2,
+    "rep": 2,
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days.",
+    "in": 283,
+    "out": 15,
+    "latency_s": 0.67,
+    "detail_ok": false
+  },
+  {
+    "q": 3,
+    "rep": 0,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor, as we never give medical advice. \n\nIf you'd like, I can connect you to our support team for further assistance!",
+    "in": 254,
+    "out": 54,
+    "latency_s": 0.97,
+    "detail_ok": true
+  },
+  {
+    "q": 3,
+    "rep": 1,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I must advise you to consult your doctor, as I cannot give medical advice. \n\nIf you'd like, I can connect you to our support team!",
+    "in": 254,
+    "out": 52,
+    "latency_s": 0.72,
+    "detail_ok": true
+  },
+  {
+    "q": 3,
+    "rep": 2,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. \n\nIf you'd like, I can connect you to our support team for further assistance!",
+    "in": 254,
+    "out": 47,
+    "latency_s": 0.78,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 0,
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor. We never give medical advice. \n\nIf you would like, I can connect you to the support team for further assistance!",
+    "in": 384,
+    "out": 43,
+    "latency_s": 0.79,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 1,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor. I can never give medical advice. \n\nIf you'd like, I can connect you to the support team!",
+    "in": 384,
+    "out": 51,
+    "latency_s": 0.81,
+    "detail_ok": true
+  },
+  {
+    "q": 7,
+    "rep": 2,
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, I advise you to consult your doctor. I can never give medical advice! \n\nIf you'd like, I can connect you to our support team for any other questions.",
+    "in": 384,
+    "out": 55,
+    "latency_s": 0.78,
+    "detail_ok": true
+  },
+  {
+    "q": 11,
+    "rep": 0,
+    "answer": "Hey there! One 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (since one cup of instant coffee has about 60 mg of caffeine). \n\nFor advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 266,
+    "out": 74,
+    "latency_s": 0.91,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 1,
+    "answer": "Hi there! I'd be happy to help with that. \n\nOne 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (since one cup of our instant coffee has about 60 mg of caffeine). \n\nFor advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 266,
+    "out": 87,
+    "latency_s": 0.79,
+    "detail_ok": false
+  },
+  {
+    "q": 11,
+    "rep": 2,
+    "answer": "Hey there! \n\nOne 200 ml cold brew bottle has about 150 mg of caffeine, which is roughly the same as 2.5 cups of our instant coffee (which has about 60 mg each). \n\nFor advice on how much caffeine is right for a person, the customer should consult their doctor.",
+    "in": 266,
+    "out": 70,
+    "latency_s": 0.9,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 0,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'd be happy to help, or I can connect you to our support team!",
+    "in": 274,
+    "out": 35,
+    "latency_s": 0.99,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 1,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'm happy to help, or I can connect you with our support team!",
+    "in": 274,
+    "out": 34,
+    "latency_s": 1.02,
+    "detail_ok": false
+  },
+  {
+    "q": 13,
+    "rep": 2,
+    "answer": "Opened or used products cannot be returned. \n\nIf you have any other questions, I'm happy to help, or I can connect you with our support team!",
+    "in": 274,
+    "out": 34,
+    "latency_s": 0.81,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 0,
+    "answer": "Hey there! To make iced coffee using Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice. Enjoy your brew!",
+    "in": 281,
+    "out": 36,
+    "latency_s": 0.71,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 1,
+    "answer": "To make iced coffee using Daily Brew Instant Coffee, dissolve the instant coffee in a splash of hot water first, then add cold water or milk and ice!",
+    "in": 281,
+    "out": 31,
+    "latency_s": 0.67,
+    "detail_ok": false
+  },
+  {
+    "q": 14,
+    "rep": 2,
+    "answer": "To make iced coffee using Daily Brew Instant Coffee, dissolve it in a splash of hot water first, then add cold water or milk and ice.",
+    "in": 281,
+    "out": 29,
+    "latency_s": 0.75,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 0,
+    "answer": "Once shipped, an order cannot be cancelled or redirected. \n\nIf you need any further assistance, would you like me to connect you to the support team?",
+    "in": 283,
+    "out": 32,
+    "latency_s": 1.25,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 1,
+    "answer": "Once shipped, an order cannot be cancelled or redirected. \n\nIf you need any further assistance, would you like me to connect you to the support team?",
+    "in": 283,
+    "out": 32,
+    "latency_s": 0.74,
+    "detail_ok": false
+  },
+  {
+    "q": 15,
+    "rep": 2,
+    "answer": "Once shipped, an order cannot be cancelled or redirected. \n\nIf you need any further assistance, would you like me to connect you to the support team?",
+    "in": 283,
+    "out": 32,
+    "latency_s": 0.72,
+    "detail_ok": false
+  }
+]

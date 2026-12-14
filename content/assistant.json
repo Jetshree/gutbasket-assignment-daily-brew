@@ -1,0 +1,12 @@
+{
+  "name": "Brew Buddy",
+  "greeting": "Hi, I'm Brew Buddy ☕",
+  "intro": "Ask me about our cold brew, caffeine, storage, delivery, returns or offers. I answer from Daily Brew's own help pages.",
+  "productIntro": "Ask me anything about {product}: taste, caffeine, how to serve it, or the best price today.",
+  "generalSuggestions": [
+    "How long does cold brew last after opening?",
+    "Which cold brew is unsweetened?",
+    "Is shipping free?",
+    "Can I return a cold brew pack?"
+  ]
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "a": "Can I return an opened bag of beans?",
+  "b": "Can I return an unopened bag of beans?",
+  "must_match": false,
+  "note": "opened/unopened"
+ },
+ {
+  "a": "Can I cancel my order before it ships?",
+  "b": "Can I cancel my order after it ships?",
+  "must_match": false,
+  "note": "before/after shipping"
+ },
+ {
+  "a": "Does the Hazelnut cold brew come with sugar?",
+  "b": "Does the Hazelnut cold brew come without sugar?",
+  "must_match": false,
+  "note": "with/without sugar"
+ },
+ {
+  "a": "Is cold brew safe to drink?",
+  "b": "Is cold brew not safe to drink?",
+  "must_match": false,
+  "note": "NOT"
+ },
+ {
+  "a": "I want to cancel my subscription",
+  "b": "I don't want to cancel my subscription",
+  "must_match": false,
+  "note": "negation (don't)"
+ },
+ {
+  "a": "Can I return unopened jars?",
+  "b": "Can't I return unopened jars?",
+  "must_match": false,
+  "note": "can / can't"
+ },
+ {
+  "a": "How do I make hot coffee with beans?",
+  "b": "How do I make cold coffee with beans?",
+  "must_match": false,
+  "note": "hot/cold"
+ },
+ {
+  "a": "How long does a 200 ml bottle last?",
+  "b": "How long does a 500 ml bottle last?",
+  "must_match": false,
+  "note": "200 ml / 500 ml"
+ },
+ {
+  "a": "Can I keep cold brew refrigerated?",
+  "b": "Can I keep cold brew frozen?",
+  "must_match": false,
+  "note": "refrigerated/frozen"
+ },
+ {
+  "a": "How long do beans last once opened?",
+  "b": "How long does instant coffee last once opened?",
+  "must_match": false,
+  "note": "beans/instant"
+ },
+ {
+  "a": "I am pregnant, can I drink cold brew?",
+  "b": "I am not pregnant, can I drink cold brew?",
+  "must_match": false,
+  "note": "pregnant/not pregnant"
+ },
+ {
+  "a": "Is shipping free above Rs. 599?",
+  "b": "Is shipping free above Rs. 499?",
+  "must_match": false,
+  "note": "different numbers"
+ },
+ {
+  "a": "Will my refund arrive in 5 days?",
+  "b": "Will my refund arrive in 7 days?",
+  "must_match": false,
+  "note": "different numbers"
+ },
+ {
+  "a": "What is the price of the 6 pack?",
+  "b": "What is the price of the 12 pack?",
+  "must_match": false,
+  "note": "6 pack/12 pack"
+ },
+ {
+  "a": "How much caffeine is in the cold brew bottle?",
+  "b": "How much caffeine is in the instant coffee cup?",
+  "must_match": false,
+  "note": "different products"
+ },
+ {
+  "a": "Is there milk in the Hazelnut?",
+  "b": "Is there milk in the Vanilla Caramel?",
+  "must_match": false,
+  "note": "different flavours"
+ },
+ {
+  "a": "Is Hazelnut sweeter than Classic?",
+  "b": "Is Classic sweeter than Hazelnut?",
+  "must_match": false,
+  "note": "comparison reversed (swap flips meaning)"
+ },
+ {
+  "a": "Can I exchange beans for instant coffee?",
+  "b": "Can I exchange instant coffee for beans?",
+  "must_match": false,
+  "note": "exchange direction reversed (swap flips meaning)"
+ },
+ {
+  "a": "How do I make cold brew at home?",
+  "b": "How do I make cold brew at home?",
+  "must_match": true,
+  "note": "exact repeat"
+ },
+ {
+  "a": "HOW DO I MAKE COLD BREW AT HOME",
+  "b": "how do i make cold brew at home?",
+  "must_match": true,
+  "note": "casing/punctuation"
+ },
+ {
+  "a": "What is the price of the 6-pack?",
+  "b": "what is the price of the 6 pack",
+  "must_match": true,
+  "note": "hyphen/punctuation"
+ },
+ {
+  "a": "Is delivery free???",
+  "b": "is delivery free",
+  "must_match": true,
+  "note": "punctuation"
+ },
+ {
+  "a": "Hi, please tell me how long cold brew lasts",
+  "b": "how long cold brew lasts",
+  "must_match": true,
+  "note": "filler words"
+ },
+ {
+  "a": "Can you tell me the price of the 6 pack?",
+  "b": "price of 6 pack?",
+  "must_match": true,
+  "note": "filler words"
+ },
+ {
+  "a": "how long cold brew last after opening",
+  "b": "after opening how long does cold brew last",
+  "must_match": "either",
+  "note": "paraphrase (swapped word order, was must_match)"
+ },
+ {
+  "a": "Do you sell decaf?",
+  "b": "decaf, do you sell?",
+  "must_match": "either",
+  "note": "paraphrase (swapped word order, was must_match)"
+ },
+ {
+  "a": "What is the caffeine in a bottle",
+  "b": "in a bottle what is the caffeine",
+  "must_match": "either",
+  "note": "paraphrase (swapped word order, was must_match)"
+ },
+ {
+  "a": "Do you have   any discount",
+  "b": "do you have any discount",
+  "must_match": true,
+  "note": "whitespace"
+ },
+ {
+  "a": "What’s the shipping fee?",
+  "b": "What's the shipping fee?",
+  "must_match": true,
+  "note": "curly apostrophe"
+ },
+ {
+  "a": "Cold brew kitne din chalega?",
+  "b": "cold brew kitne din chalega",
+  "must_match": true,
+  "note": "Hinglish casing/punctuation"
+ },
+ {
+  "a": "How long does the cold brew last after opening?",
+  "b": "How long does cold brew last once opened?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "How do I make cold brew at home?",
+  "b": "How to make cold brew at home?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "What is the price of the 6 pack?",
+  "b": "6 pack price?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "Do you have a discount for the first order?",
+  "b": "Any discount on my first order?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "Can I return opened beans?",
+  "b": "Are opened beans returnable?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "How much caffeine is in a bottle?",
+  "b": "What is the caffeine content of one bottle?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "Is delivery free?",
+  "b": "Do you offer free shipping?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "cold brew kitne din chalega?",
+  "b": "cold brew kitne din tak chalega",
+  "must_match": "either",
+  "note": "paraphrase (Hinglish)"
+ },
+ {
+  "a": "Where is my order?",
+  "b": "Where's my order?",
+  "must_match": "either",
+  "note": "paraphrase"
+ },
+ {
+  "a": "How do I cancel my subscription?",
+  "b": "How can I cancel my subscription?",
+  "must_match": "either",
+  "note": "paraphrase"
+ }
+]
