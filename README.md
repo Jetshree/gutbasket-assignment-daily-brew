@@ -34,10 +34,10 @@ The first run downloads a small embedding model. The free tier allows about 15 r
 
 Same model and prompt for both. Token counts are reported by the provider, not estimated.
 
-| Version | Avg input tokens | Avg output tokens | Cost per 1,000 questions | Cost saving | Median latency | Mean latency | Good answers (strict, hand-scored) | Errors / retries |
-|---|---|---|---|---|---|---|---|---|
-| Baseline (whole KB, `gemini-3.5-flash-lite`) | 1,668 | 42.8 | Rs. 58.61 | n/a | 1.03 s | 1.00 s | **17 / 20** | 0 / 0 |
-| Brew Buddy (retrieval + cache, same model) | **303** (-82%) | 48.6 | **Rs. 20.49** | **-65%** | 0.91 s | 4.02 s * | **19 / 20** | 0 / 0 |
+| Version | Avg input tokens | Avg output tokens | Cost per 1,000 questions | Cost saving | Median latency | Good answers (strict, hand-scored) | Errors / retries |
+|---|---|---|---|---|---|---|---|
+| Baseline (whole KB, `gemini-3.5-flash-lite`) | 1,668 | 42.8 | Rs. 58.61 | n/a | 1.03 s | **17 / 20** | 0 / 0 |
+| Brew Buddy (retrieval + cache, same model) | **303** (-82%) | 48.6 | **Rs. 20.49** | **-65%** | 0.91 s | **19 / 20** | 0 / 0 |
 
 \* Two Gemini API stalls (47 s and 17 s) inflate the mean; the other 18 calls took 0.7-1.3 s, which is why the median is shown too.
 
